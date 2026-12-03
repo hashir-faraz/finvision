@@ -1072,33 +1072,34 @@
   /* ---------------- Seed data (real statements, first load only) ---------------- */
   const SEED_DATA = {
     savings: {
-      balance: 61513.20,
+      balance: 66013.20,
       transactions: [
-        {id:'s2',  date:'27 Oct 2026', desc:'Salary credit — Farogh Zakaria', amount:4500,   bal:61513.20},
-        {id:'s3',  date:'30 Sep 2026', desc:'Salary credit — Farogh Zakaria', amount:4500,   bal:57013.20},
+        {id:'s1',  date:'27 Nov 2026 at 01:08 PM', desc:'Fund transfer — Farogh Zakaria', amount:4500, bal:66013.20},
+        {id:'s2',  date:'27 Oct 2026', desc:'Fund transfer — Farogh Zakaria', amount:4500,   bal:61513.20},
+        {id:'s3',  date:'30 Sep 2026', desc:'Fund transfer — Farogh Zakaria', amount:4500,   bal:57013.20},
         {id:'s4',  date:'10 Sep 2026', desc:'Outgoing payment — Watch',      amount:-550,    bal:52513.20},
         {id:'s5',  date:'10 Sep 2026', desc:'Transfer charge (Fawran)',      amount:-0.5,    bal:53063.20},
-        {id:'s6',  date:'26 Aug 2026', desc:'Salary credit — Farogh Zakaria', amount:4500,   bal:53063.70},
+        {id:'s6',  date:'26 Aug 2026', desc:'Fund transfer — Farogh Zakaria', amount:4500,   bal:53063.70},
         {id:'s7',  date:'23 Aug 2026', desc:'Outgoing payment — GM',         amount:-220,    bal:48563.70},
         {id:'s8',  date:'23 Aug 2026', desc:'Transfer charge (Fawran)',      amount:-0.5,    bal:48783.70},
         {id:'s9',  date:'19 Aug 2026', desc:'Security deposit — CC limit block', amount:-1200, bal:48784.20},
         {id:'s10', date:'16 Aug 2026', desc:'Outgoing payment — Credit card deposit', amount:-2200, bal:49984.20},
         {id:'s11', date:'16 Aug 2026', desc:'Transfer charge (Fawran)',      amount:-2,      bal:52184.20},
         {id:'s12', date:'16 Aug 2026', desc:'Standing order transfer',      amount:-500,    bal:52186.20},
-        {id:'s13', date:'26 Jul 2026', desc:'Salary credit — Farogh Zakaria', amount:4500,   bal:52686.20},
+        {id:'s13', date:'26 Jul 2026', desc:'Fund transfer — Farogh Zakaria', amount:4500,   bal:52686.20},
         {id:'s14', date:'16 Jul 2026', desc:'Standing order transfer',      amount:-500,    bal:48186.20},
         {id:'s15', date:'12 Jul 2026', desc:'Payment credit',               amount:10257.20,bal:48686.20},
         {id:'s16', date:'07 Jul 2026', desc:'Outgoing payment — Watch',      amount:-700,    bal:38429.00},
         {id:'s17', date:'07 Jul 2026', desc:'Transfer charge (Fawran)',      amount:-0.5,    bal:39129.00},
-        {id:'s18', date:'25 Jun 2026', desc:'Salary credit — Farogh Zakaria', amount:4500,   bal:39129.50},
+        {id:'s18', date:'25 Jun 2026', desc:'Fund transfer — Farogh Zakaria', amount:4500,   bal:39129.50},
         {id:'s19', date:'24 Jun 2026', desc:"Outgoing payment — Nando's",   amount:-120,    bal:34629.50},
         {id:'s20', date:'24 Jun 2026', desc:'Transfer charge (Fawran)',      amount:-0.5,    bal:34749.50},
         {id:'s21', date:'14 Jun 2026', desc:'Standing order transfer',      amount:-500,    bal:34750.00},
-        {id:'s22', date:'25 May 2026', desc:'Salary credit — Farogh Zakaria', amount:4500,   bal:35250.00},
+        {id:'s22', date:'25 May 2026', desc:'Fund transfer — Farogh Zakaria', amount:4500,   bal:35250.00},
         {id:'s23', date:'17 May 2026', desc:'Outgoing payment — Fine',      amount:-500,    bal:30750.00},
         {id:'s24', date:'14 May 2026', desc:'Standing order transfer',      amount:-500,    bal:31250.00},
         {id:'s25', date:'14 Apr 2026', desc:'Standing order transfer',      amount:-500,    bal:31750.00},
-        {id:'s26', date:'25 Mar 2026', desc:'Salary credit — Farogh Zakaria', amount:4750,   bal:32250.00}
+        {id:'s26', date:'25 Mar 2026', desc:'Fund transfer — Farogh Zakaria', amount:4750,   bal:32250.00}
       ]
     },
     saver: {
@@ -1244,9 +1245,9 @@
   /* ---------------- One-time migration: trim savings history to the -550 Watch entry ---------------- */
   (function migrateSavingsHistory(){
     try{
-      if(!localStorage.getItem('vl_seed_v5')){
+      if(!localStorage.getItem('vl_seed_v6')){
         localStorage.setItem('vl_tx_savings', JSON.stringify(SEED_DATA.savings));
-        localStorage.setItem('vl_seed_v5', '1');
+        localStorage.setItem('vl_seed_v6', '1');
       }
     }catch(e){}
   })();
